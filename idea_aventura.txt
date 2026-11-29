@@ -1,3 +1,5 @@
+[OBSOLETO] Borrador conceptual original. No es canon: las reglas están en neobilbao-ruleset y la campaña en chapters/.
+
 NEOBILBAO // LA LOTERÍA AZUL
 ARCHIVO 2084 // DOSSIER DE CAMPAÑA PARA EL SISTEMA ZINA
 Módulo de precuela // Temática: Noir corporativo, falsa meritocracia y ciberpunk de los 90.

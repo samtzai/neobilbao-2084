@@ -3,9 +3,9 @@ License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 
 ### *El Espejismo del Mérito y el Proyecto IZAR*
 
 > **Manual de campaña, módulo de precuela y guía del Director de Juego para ambientación ciberpunk noir**  
-> **Sistema ZINA 2084** (motor narrativo emocional basado en *PbtA* / *The Veil*)  
+> **Sistema ZINA** — requiere el manual [NeoBilbao: Manual de Reglas y Ambientación](https://github.com/samtzai/neobilbao-ruleset), fuente única de reglas y arquetipos  
 > **Autor:** Samtzai | **Ambientación:** NeoBilbao, Distrito 7 «La Margen» (Año 2084)  
-> 🛡️ **Aviso sin spoilers:** Este documento introduce la ambientación urbana, las reglas emocionales y los arquetipos para los jugadores sin desvelar los secretos reservados al Director de Juego.
+> ⚠️ **Libro del Director:** El PDF contiene los secretos de la campaña (capítulos 2, 9 y 10). Este README no los desvela.
 
 ---
 
@@ -13,7 +13,7 @@ License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 
 
 | 📖 Manual de Campaña (PDF) | 📋 Ficha de Personaje (PDF) | 🎨 Guía de Prompts Visuales |
 | :---: | :---: | :---: |
-| [📖 **Abrir Manual Completo (45 págs, A5)**](main.pdf) | [📋 **Abrir Ficha de Personaje (A4)**](ficha_personaje.pdf) | [🎨 **Ver Prompts para Google Flow**](prompts_imagenes.md) |
+| [📖 **Abrir Manual Completo (44 págs, A5)**](main.pdf) | [📋 **Abrir Ficha de Personaje (A4)**](ficha_personaje.pdf) | [🎨 **Ver Prompts para Google Flow**](prompts_imagenes.md) |
 
 ---
 
@@ -28,41 +28,20 @@ En el año 2084, dieciocho años antes de los sucesos de *Etxearen Zina (2102)*,
 
 ---
 
-## 🎲 Motor de Reglas: ZINA 2084
+## 🎲 Reglas: ZINA con ajustes de 2084
 
-El **Sistema ZINA 2084** es una adaptación del motor emocional de *The Veil* / *PbtA* al noir urbano de los 90:
+Las reglas están en el [manual de reglas](https://github.com/samtzai/neobilbao-ruleset). Este módulo solo añade sus **ajustes de campaña**:
 
-### 1. Las Seis Estadísticas Emocionales
-Los personajes reparten el conjunto **(+2, +1, +1, 0, 0, -1)** entre:
-* **Enfadado:** Violencia visceral, rebeldía y choque físico (*Atacar / Forcejear*).
-* **Asustado:** Supervivencia, huida y reflejos ante los Secretas (*Infiltrarse / Ocultarse*).
-* **Culpable:** Mala conciencia, hackeo de terminales y desafío moral (*Investigar / Hackear*).
-* **Afligido:** Duelo, empatía profunda, conexión y curación de traumas (*Conectar / Sanar*).
-* **Pacífico:** Calma analítica, sangre fría y engaño burocrático (*Sigilo / Burocracia*).
-* **ALEGRE:** Esperanza de clase, calor de barrio y camaradería en las tascas (*Infundir Ánimo / Resistir Desesperación*).
-
-> 💡 **La Presencia de Alegre:** A diferencia del módulo de 2102 (donde la alegría está extirpada del sistema tras la Guerra del Plasma), en 2084 la clase trabajadora aún conserva la esperanza como escudo frente a la opresión.
-
-### 2. Resolución de Acciones (2d6 + Emoción)
-* **10+ (Éxito Total):** Consigues tu objetivo limpiamente sin consecuencias adversas.
-* **7–9 (Éxito con Coste):** Logras tu objetivo, pero sufres desgaste, aumentas tu nivel de Zama o llamas la atención de los Auditores.
-* **6 o menos (Fallo):** Las cosas salen mal; el Director realiza un movimiento duro y la tensión se dispara.
-
-### 3. Zama (Estrés y Colapso)
-Escala de **0 a 6 de Zama**. Mide la sobrecarga psicológica y neurotóxica. Al llegar a 6 puntos, el personaje sufre un **Colapso** (pánico, catatonia o sumisión). Se reduce descansando en lugares seguros y compartiendo momentos humanos.
-
-### 4. Reserva de Auzolan
-Un fondo grupal de puntos de solidaridad barrial (1 punto por jugador) que puede gastarse para prestar apoyo (+1 a tirada), declarar recursos ocultos en la ficción o aliviar el estrés de los aliados.
+* **La Alegre sigue viva:** seis emociones con el reparto **(+2, +1, +1, 0, 0, -1)** e *Infundir Esperanza* disponible.
+* **El Lazo de 2084:** alguien a quien proteges o has perdido, siempre tocado por el Programa Azul. Invocarlo da ventaja; traicionarlo cuesta 2 de Zama.
+* **La Resonancia Azul:** presenciar los efectos del Proyecto IZAR es un horror que rompe (2 de Zama).
+* **Tres relojes de campaña:** la Limpieza de los Auditores, la degradación de Ane y la alarma de la Cúpula.
 
 ---
 
-## 👥 Arquetipos de la Cuadrilla
+## 👥 La Cuadrilla de La Margen
 
-1. **El Sabueso de Distrito:** Detective privado o ex-agente de seguridad con gabardina húmeda que conoce todos los trucos de los Secretas.
-2. **La Biohacker de La Margen:** Técnica punk que okupa el Gaztetxe digital «Kutxa» y maneja soldadores, cables coaxiales y monitores CRT.
-3. **El Celador de Gurutzeta:** Sanitario quemado por turnos dobles en el hospital público, con acceso a fármacos y empatía desbordada.
-4. **El Burócrata Arrepentido:** Oficinista de Orekak-Corp que tramitaba los expedientes del Índice Azul sabiendo que la lotería estaba amañada.
-5. **El Familiar del «Premiado»:** Pariente directo de un ganador secuestrado; no tiene nada que perder y lucha con una llave de tubo y rabia pura.
+Se usan los cinco arquetipos de 2084 del manual: **el Sabueso, la Biohacker, el Celador** (sanitario de Gurutzeta), **la Burócrata y el Familiar**. El módulo incluye **cinco personajes pregenerados** listos para jugar (Jon «Txakur», Nerea, Iñaki, Amaia y Miren Garate, la hermana de Ane), con emociones, movimientos, Vínculo, Lazo, secreto y pautas de interpretación.
 
 ---
 
@@ -71,17 +50,17 @@ Un fondo grupal de puntos de solidaridad barrial (1 punto por jugador) que puede
 1. **Fase 1: El Despertar en el Asfalto (La Investigación)**  
    Examen médico de Ane en la trastienda de la tasca «Zulo», allanamiento del dispensario periférico de Gurutzeta para robar historiales clasificados y emboscada en la estación del tren mag-lev.
 2. **Fase 2: El Subsuelo y los Descartados (El Descenso)**  
-   Descenso por las cloacas y colectores químicos de la vieja Ría de Bilbao, encuentro con la comuna de los Descartados y rescate del científico desertor Dr. Bittor Albéniz.
+   Descenso por las cloacas y colectores químicos de la Vieja Ría, encuentro con la comuna de los Descartados y rescate del científico desertor Dr. Bittor Albéniz.
 3. **Fase 3: El Ascenso a la Cúpula (La Infiltración)**  
    El violento choque estético al penetrar en la Torre Orekak: del barro y el óxido a los pasillos blancos de mármol sintético. Burla de los escáneres biométricos y descenso al búnker subterráneo -4.
 4. **Fase 4: El Evento de Resonancia Azul (El Clímax)**  
-   La colosal sala del superordenador biológico ADUR-OS v1.0. Dieciséis adultos en tanques amnióticos colapsando en una tormenta psíquica masiva. Desactivación de los tres nodos del reactor y encrucijada moral final.
+   La colosal sala del superordenador biológico ADUR-OS v1.0. Dieciséis adultos en tanques amnióticos colapsando en una tormenta psíquica masiva. Desactivación de los tres nodos del reactor, encrucijada moral final y **la cinta de Ane**, el hilo que lleva a 2102.
 
 ---
 
 ## 🖼️ Catálogo de Ilustraciones (Integración con Google Flow)
 
-El documento LaTeX incluye las llamadas a las 13 ilustraciones del libro. En la carpeta `images/` se han generado placeholders con sus nombres exactos. Cuando generes el arte final con los prompts de [`prompts_imagenes.md`](prompts_imagenes.md), simplemente sustituye los ficheros correspondientes:
+El documento LaTeX incluye las llamadas a las 13 ilustraciones del libro. Las imágenes definitivas están en `images/` (Git LFS). Los prompts usados están en [`prompts_imagenes.md`](prompts_imagenes.md):
 
 | Archivo JPG | Ubicación en el manual |
 |---|---|
@@ -114,7 +93,7 @@ make clean
 ```
 
 ### Documentos compilados resultantes:
-* `main.pdf` — Manual completo de campaña y guía del Director (45 páginas, tamaño A5).
+* `main.pdf` — Manual completo de campaña y guía del Director (44 páginas, tamaño A5).
 * `ficha_personaje.pdf` — Ficha de personaje ZINA 2084 lista para imprimir (1 página exacta, tamaño A4).
 
 ---
@@ -123,16 +102,15 @@ make clean
 
 ```text
 neobilbao-2084/
-├── main.pdf                          # Manual completo compilado (45 págs, A5)
+├── main.pdf                          # Manual completo compilado (44 págs, A5)
 ├── ficha_personaje.pdf               # Ficha de personaje para impresión (1 pág, A4)
 ├── main.tex                          # Archivo maestro LaTeX del libro
 ├── ficha_personaje.tex               # Código fuente LaTeX de la ficha de personaje
 ├── neobilbao2084.sty                 # Hoja de estilos, paleta de colores y macros
 ├── Makefile                          # Automatización de compilación con XeLaTeX
-├── .latexmkrc                        # Configuración para latexmk
 ├── LICENSE                           # Licencia Creative Commons (CC BY-NC 4.0)
 ├── prompts_imagenes.md               # Guía completa de prompts para Google Flow
-├── idea_aventura.txt                 # Documento conceptual original
+├── idea_aventura.txt                 # Borrador conceptual original (obsoleto; no es canon)
 │
 ├── chapters/                         # Capítulos modulares del libro
 │   ├── 00_portada.tex                # Portada institucional
@@ -141,11 +119,11 @@ neobilbao-2084/
 │   ├── 03_la_margen_2084.tex         # Geografía y lugares del Distrito 7
 │   ├── 04_facciones_amenazas.tex     # Los Auditores, Limpieza y los Descartados
 │   ├── 05_tecnologia_wetware.tex     # Hardware CRT, disquetes y puertos toscos
-│   ├── 06_motor_zina_2084.tex        # Reglas ZINA con las 6 emociones y Zama
-│   ├── 07_arquetipos.tex             # Playbooks de los 5 personajes
+│   ├── 06_motor_zina_2084.tex        # Ajustes de campaña sobre el manual ZINA y ejemplos
+│   ├── 07_arquetipos.tex             # Arquetipos en la campaña y 5 pregenerados
 │   ├── 08_guia_director_herramientas.tex # Consejos, relojes de tensión, tablas y PNJs
 │   ├── 09_campana_4_fases.tex        # Desarrollo paso a paso de las 4 fases
-│   └── 10_epilogo_legado_2102.tex    # Desenlace y puente con el año 2102
+│   └── 10_epilogo_legado_2102.tex    # Desenlace, la cinta de Ane y el puente con 2102
 │
 └── images/                           # Ilustraciones conceptuales y placeholders
     └── *.jpg                         # 13 imágenes preparadas para Google Flow

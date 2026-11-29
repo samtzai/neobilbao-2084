@@ -187,7 +187,7 @@ Chilling dystopian epilogue scene. A high-altitude executive corporate boardroom
 1. Genera cada imagen en **Google Flow** utilizando los prompts correspondientes.
 2. Descarga la imagen y renómbrala con el **nombre exacto de fichero** indicado en la tabla (ej. `01_distrito7_la_margen.jpg`).
 3. Guarda los archivos JPG en la carpeta:
-   `/home/samtzai/projects/rol_playing_games/neobilbao-2084/images/`
+   `images/` (dentro del repositorio)
 4. Ejecuta en el directorio del proyecto:
    ```bash
    make
