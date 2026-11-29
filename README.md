@@ -60,23 +60,24 @@ Se usan los cinco arquetipos de 2084 del manual: **el Sabueso, la Biohacker, el 
 
 ## 🖼️ Catálogo de Ilustraciones (Integración con Google Flow)
 
-El documento LaTeX incluye las llamadas a las 13 ilustraciones del libro. Las imágenes definitivas están en `images/` (Git LFS). Los prompts usados están en [`prompts_imagenes.md`](prompts_imagenes.md):
+El libro incluye 13 ilustraciones de escena y 5 retratos de los personajes pregenerados (`retrato_*.jpg`), en estilo de cómic europeo (línea clara, nocturno). Las imágenes definitivas están en `images/` (Git LFS, ≥250 ppi a tamaño A5). Los prompts usados están en [`prompts_imagenes.md`](prompts_imagenes.md):
 
 | Archivo JPG | Ubicación en el manual |
 |---|---|
-| `00_portada_neobilbao_2084.jpg` | Portada oficial |
-| `01_distrito7_la_margen.jpg` | Cap. 1: Vista de La Margen |
-| `02_ane_garate_reaparicion.jpg` | Cap. 1: Ane Garate en la tasca |
-| `03_proyecto_izar_laboratorio.jpg` | Cap. 2: Búnker del Proyecto IZAR |
-| `04_los_secretas_auditores.jpg` | Cap. 4: Los Auditores en el andén |
-| `05_limpieza_sanitaria_furgoneta.jpg` | Cap. 4: Furgoneta de Limpieza |
-| `06_descartados_antigua_ria.jpg` | Cap. 4: Comuna de los Descartados |
-| `07_tecnologia_crt_terminales.jpg` | Cap. 5: Monitores CRT y hardware |
-| `08_arquetipos_la_margen.jpg` | Cap. 7: Los cinco protagonistas |
-| `09_descenso_subsuelo_alcantarillas.jpg` | Cap. 9: Descenso por colectores |
-| `10_infiltracion_cupula_blanca.jpg` | Cap. 9: Infiltración en la Cúpula |
-| `11_evento_resonancia_azul.jpg` | Cap. 9: Colapso del mainframe |
-| `12_epilogo_semilla_2102.jpg` | Cap. 10: Semilla del Velo 2102 |
+| `portada_2084.jpg` | Portada oficial |
+| `la_margen_calle.jpg` | Cap. 1: Vista de La Margen |
+| `tasca_reencuentro.jpg` | Cap. 1: Ane Garate en la tasca |
+| `laboratorio.jpg` | Cap. 2: Búnker del Proyecto IZAR |
+| `auditores_anden.jpg` | Cap. 4: Los Auditores en el andén |
+| `furgoneta_blanca.jpg` | Cap. 4: Furgoneta de Limpieza |
+| `vieja_ria_hoguera.jpg` | Cap. 4: Comuna de los Descartados |
+| `mesa_crt.jpg` | Cap. 5: Monitores CRT y hardware |
+| `cuadrilla_2084.jpg` | Cap. 7: Los cinco protagonistas |
+| `colector_descenso.jpg` | Cap. 9: Descenso por colectores |
+| `pasillo_cupula.jpg` | Cap. 9: Infiltración en la Cúpula |
+| `sala_mainframe.jpg` | Cap. 9: Colapso del mainframe |
+| `ventanal_directivos.jpg` | Cap. 10: Semilla del Velo 2102 |
+| `retrato_jon.jpg` · `retrato_nerea.jpg` · `retrato_inaki.jpg` · `retrato_amaia.jpg` · `retrato_miren.jpg` | Cap. 7: retratos de los pregenerados |
 
 ---
 
@@ -126,7 +127,7 @@ neobilbao-2084/
 │   └── 10_epilogo_legado_2102.tex    # Desenlace, la cinta de Ane y el puente con 2102
 │
 └── images/                           # Ilustraciones conceptuales y placeholders
-    └── *.jpg                         # 13 imágenes preparadas para Google Flow
+    └── *.jpg                         # 13 escenas + 5 retratos (Git LFS)
 ```
 
 ---
