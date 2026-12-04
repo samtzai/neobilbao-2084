@@ -96,6 +96,16 @@ make clean
 ### Documentos compilados resultantes:
 * `main.pdf` — Manual completo de campaña y guía del Director (44 páginas, tamaño A5).
 * `ficha_personaje.pdf` — Ficha de personaje ZINA 2084 lista para imprimir (1 página exacta, tamaño A4).
+* `atrezzo.pdf` — Paquete de atrezzo imprimible (15 páginas A4, 2 apaisadas).
+
+### Atrezzo imprimible
+`atrezzo.pdf` reúne 14 páginas de objetos para imprimir y recortar: cartel del Programa Azul, boletín NB·Red, tarjetas de secreto y foto de Ane, credenciales, mapa del Distrito 7, tickets térmicos, archivo de Gurutzeta, pantallas CRT, mapa del búnker -4, relojes de tensión, fichas de Auzolan, condiciones y entorno, equipo y Neuro-Ciclotox, botín 1d10, y el epílogo (folleto, acta reservada y cinta de Ane). La primera página indica al Director cuándo se entrega cada pieza, sin spoilers dentro de las líneas de corte.
+
+```bash
+make atrezzo   # HTML + CSS -> PDF con Google Chrome sin cabeza (Python 3, Pillow y NumPy)
+```
+
+El código está en `atrezzo/paginas/*.py` (una página por archivo), `atrezzo/atrezzo.css` y `atrezzo/build_atrezzo.py`; `atrezzo/prepare_assets.py` prepara retratos, escenas y texturas. Las fuentes tipográficas extra van en `atrezzo/fonts/`.
 
 ---
 
@@ -105,6 +115,7 @@ make clean
 neobilbao-2084/
 ├── main.pdf                          # Manual completo compilado (44 págs, A5)
 ├── ficha_personaje.pdf               # Ficha de personaje para impresión (1 pág, A4)
+├── atrezzo.pdf                       # Paquete de atrezzo imprimible (15 págs, A4)
 ├── main.tex                          # Archivo maestro LaTeX del libro
 ├── ficha_personaje.tex               # Código fuente LaTeX de la ficha de personaje
 ├── neobilbao2084.sty                 # Hoja de estilos, paleta de colores y macros
@@ -125,6 +136,11 @@ neobilbao-2084/
 │   ├── 08_guia_director_herramientas.tex # Consejos, relojes de tensión, tablas y PNJs
 │   ├── 09_campana_4_fases.tex        # Desarrollo paso a paso de las 4 fases
 │   └── 10_epilogo_legado_2102.tex    # Desenlace, la cinta de Ane y el puente con 2102
+│
+├── atrezzo/                          # Generador del paquete de atrezzo
+│   ├── paginas/                      # Una página por archivo Python
+│   ├── build_atrezzo.py              # Ensambla el HTML y lanza Chrome
+│   └── prepare_assets.py             # Recorta retratos, escenas y texturas
 │
 └── images/                           # Ilustraciones conceptuales y placeholders
     └── *.jpg                         # 13 escenas + 5 retratos (Git LFS)
