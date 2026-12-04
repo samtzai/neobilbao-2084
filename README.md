@@ -13,7 +13,17 @@ License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 
 
 | 📖 Manual de Campaña (PDF) | 📋 Ficha de Personaje (PDF) | 🎨 Guía de Prompts Visuales |
 | :---: | :---: | :---: |
-| [📖 **Abrir Manual Completo (44 págs, A5)**](main.pdf) | [📋 **Abrir Ficha de Personaje (A4)**](ficha_personaje.pdf) | [🎨 **Ver Prompts para Google Flow**](prompts_imagenes.md) |
+| [📖 **Descargar manual (46 págs, A5)**](https://github.com/samtzai/neobilbao-2084/raw/main/main.pdf) | [📋 **Descargar ficha (A4)**](https://github.com/samtzai/neobilbao-2084/raw/main/ficha_personaje.pdf) | [🎨 **Ver Prompts para Google Flow**](prompts_imagenes.md) |
+
+## Descargas
+
+Enlaces de **descarga directa** de los PDF compilados (rama `main`):
+
+| Documento | Contenido | Descarga |
+| :--- | :--- | :--- |
+| Manual de campaña | Libro del Director, A5 | [**main.pdf**](https://github.com/samtzai/neobilbao-2084/raw/main/main.pdf) (46 pp., 22,0 MiB) |
+| Ficha de personaje | Hoja ZINA 2084, A4 | [**ficha_personaje.pdf**](https://github.com/samtzai/neobilbao-2084/raw/main/ficha_personaje.pdf) (1 p.) |
+| Atrezzo imprimible | Piezas recortables, A4 (2 apaisadas) | [**atrezzo.pdf**](https://github.com/samtzai/neobilbao-2084/raw/main/atrezzo.pdf) (15 pp., 5,5 MiB) |
 
 ---
 
@@ -94,12 +104,12 @@ make clean
 ```
 
 ### Documentos compilados resultantes:
-* `main.pdf` — Manual completo de campaña y guía del Director (44 páginas, tamaño A5).
-* `ficha_personaje.pdf` — Ficha de personaje ZINA 2084 lista para imprimir (1 página exacta, tamaño A4).
-* `atrezzo.pdf` — Paquete de atrezzo imprimible (15 páginas A4, 2 apaisadas).
+* [`main.pdf`](https://github.com/samtzai/neobilbao-2084/raw/main/main.pdf) — Manual completo de campaña y guía del Director (46 páginas, tamaño A5, 22,0 MiB).
+* [`ficha_personaje.pdf`](https://github.com/samtzai/neobilbao-2084/raw/main/ficha_personaje.pdf) — Ficha de personaje ZINA 2084 lista para imprimir (1 página exacta, tamaño A4).
+* [`atrezzo.pdf`](https://github.com/samtzai/neobilbao-2084/raw/main/atrezzo.pdf) — Paquete de atrezzo imprimible (15 páginas A4, 2 apaisadas, 5,5 MiB).
 
 ### Atrezzo imprimible
-`atrezzo.pdf` reúne 14 páginas de objetos para imprimir y recortar: cartel del Programa Azul, boletín NB·Red, tarjetas de secreto y foto de Ane, credenciales, mapa del Distrito 7, tickets térmicos, archivo de Gurutzeta, pantallas CRT, mapa del búnker -4, relojes de tensión, fichas de Auzolan, condiciones y entorno, equipo y Neuro-Ciclotox, botín 1d10, y el epílogo (folleto, acta reservada y cinta de Ane). La primera página indica al Director cuándo se entrega cada pieza, sin spoilers dentro de las líneas de corte.
+[`atrezzo.pdf`](https://github.com/samtzai/neobilbao-2084/raw/main/atrezzo.pdf) reúne 14 páginas de objetos para imprimir y recortar: cartel del Programa Azul, boletín NB·Red, tarjetas de secreto y foto de Ane, credenciales, mapa del Distrito 7, tickets térmicos, archivo de Gurutzeta, pantallas CRT, mapa del búnker -4, relojes de tensión, fichas de Auzolan, condiciones y entorno, equipo y Neuro-Ciclotox, botín 1d10, y el epílogo (folleto, acta reservada y cinta de Ane). La primera página indica al Director cuándo se entrega cada pieza, sin spoilers dentro de las líneas de corte.
 
 ```bash
 make atrezzo   # HTML + CSS -> PDF con Google Chrome sin cabeza (Python 3, Pillow y NumPy)
@@ -113,7 +123,7 @@ El código está en `atrezzo/paginas/*.py` (una página por archivo), `atrezzo/a
 
 ```text
 neobilbao-2084/
-├── main.pdf                          # Manual completo compilado (44 págs, A5)
+├── main.pdf                          # Manual completo compilado (46 págs, A5)
 ├── ficha_personaje.pdf               # Ficha de personaje para impresión (1 pág, A4)
 ├── atrezzo.pdf                       # Paquete de atrezzo imprimible (15 págs, A4)
 ├── main.tex                          # Archivo maestro LaTeX del libro
